@@ -1,4 +1,4 @@
-Una vez el padre haya diligenciado el formulario de admisión, la persona encargada por parte del colegio del proceso de admisiones, debe ingresar a las respuestas del formulario y marcar como **Aprobada** las respuestas de los estudiantes que continuarán en el proceso de admisión.
+Una vez el padre o acudiente del estudiante haya diligenciado el formulario de admisión, la persona encargada por parte del colegio del proceso de admisiones, debe ingresar a las respuestas del formulario y marcar como **Aprobada** las respuestas de los estudiantes que continuarán en el proceso de admisión.
 
 ![image](https://user-images.githubusercontent.com/58488533/94033050-32ec1880-fd86-11ea-9bf1-14c7445b3b1e.png)
 
@@ -17,7 +17,7 @@ Para importar los estudiantes aprobados, debe hacer click en el botón de **Impo
 ![image](https://user-images.githubusercontent.com/58488533/94041113-6c755180-fd8f-11ea-9220-cd7e4c1a3db0.png)
 
 Una vez haya importado los estudiantes a EvalWeb, debe ingresar a la Agenda Virtual. 
-Allí debe ingresar al módulo de cuestionarios y buscar el cuestionario de admisión correspondiente, seguido hacer click en el botón **Editar Cuestionario**
+Allí debe ingresar al módulo de cuestionarios y buscar el cuestionario de admisión correspondiente, seguido hacer click en el botón **Editar Cuestionario**, allí debe seleccionar a los estudiantes que presentarán el cuestionario de admisión, en la sección de **Aplicar A**
 
 ![image](https://user-images.githubusercontent.com/58488533/94051577-57072400-fd9d-11ea-913c-b4ef4ed04023.png)
 
