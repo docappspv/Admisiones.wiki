@@ -24,5 +24,3 @@ Allí debe ingresar al módulo de cuestionarios y buscar el cuestionario de admi
 ![image](https://user-images.githubusercontent.com/58488533/94061337-dc450580-fdaa-11ea-8971-12e81f0b8c9f.png)
 
 ![image](https://user-images.githubusercontent.com/58488533/94068033-4910cd80-fdb4-11ea-87e3-5cf132b1cc0a.png)
-
-
